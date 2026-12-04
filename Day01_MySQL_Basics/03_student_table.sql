@@ -12,7 +12,7 @@ Constraints used:
 */
 USE college_db;
 
-CREATE TABLE student
+CREATE TABLE IF NOT EXISTS student
 (
     student_id INT PRIMARY KEY AUTO_INCREMENT,
 
