@@ -1,78 +1,35 @@
-\# Day 01 - MySQL Basics
+# MCA-MySQL-Practical-2026-27
 
+Daily MySQL practical tasks, SQL solutions, database design, and records of learning progress.
 
+## Student Information
 
-\## Topics Covered
+- **Name:** Jeffin Sojan
+- **Programme:** MCA
+- **Academic Year:** 2026–2027
 
+## Objective
 
+This repository maintains a record of my daily learning activities, MySQL practical tasks, SQL queries, and database management exercises.
 
-1\. MySQL database creation
+## Topics Covered
 
-2\. Department table creation
+| **Session** | **Topic** | **Status** |
+|---|---|---|
+| Day 01 | MySQL Fundamentals and Constraints | Completed |
+| └── Day 01 Follow-up | College Database Management and Queries | Completed |
+| Day 02 | DML Operations | Pending |
+| Day 03 | SELECT Statements | Pending |
+| Day 04 | SQL Operators | Pending |
+| Day 05 | Aggregate Functions | Pending |
 
-3\. Student table creation
+## Learning Evidence
 
-4\. Course table creation
+Each practical exercise is organised into SQL files with appropriate descriptions and comments.
 
-5\. SQL constraints
+- SQL scripts covering individual practical sessions.
+- Exercises involving database creation and table management.
+- SQL query execution and result verification.
+- Practical screenshots documenting the work and learning progress.
 
-6\. Constraint testing
-
-7\. Library database assignment
-
-
-
-\## SQL Concepts Practised
-
-
-
-\- CREATE DATABASE
-
-\- USE
-
-\- CREATE TABLE
-
-\- PRIMARY KEY
-
-\- AUTO\_INCREMENT
-
-\- NOT NULL
-
-\- UNIQUE
-
-\- DEFAULT
-
-\- CHECK
-
-\- FOREIGN KEY
-
-\- DESCRIBE
-
-\- SHOW TABLES
-
-
-
-\## Practical Environment
-
-
-
-\- Database: MySQL
-
-\- Interface: MySQL Workbench
-
-\- Version: Add your installed version
-
-
-
-\## Learning Outcome
-
-
-
-Successfully created databases and tables,
-
-implemented SQL constraints, and tested
-
-database operations.
-
-
-
+The Git commit history also serves as a record of my ongoing learning activities and progress throughout the MCA programme.
