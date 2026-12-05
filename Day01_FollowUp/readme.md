@@ -63,13 +63,13 @@ The SQL solutions for this session are maintained in the `Session1_Followup` fol
 
 | **No.** | **SQL File** |
 |---|---|
-| 01 | `Session1_Followup_26PMC105_SQL01_Check_Database.sql` |
-| 02 | `Session1_Followup_26PMC105_SQL02_Insert_Departments.sql` |
-| 03 | `Session1_Followup_26PMC105_SQL03_Insert_Students.sql` |
-| 04 | `Session1_Followup_26PMC105_SQL04_Insert_Courses.sql` |
-| 05 | `Session1_Followup_26PMC105_SQL05_Update_Delete.sql` |
-| 06 | `Session1_Followup_26PMC105_SQL06_Alter_Table.sql` |
-| 07 | `Session1_Followup_26PMC105_SQL07_Data_Queries.sql` |
+| 01 | `Session1_Followup_26PMC132_SQL01_Check_Database.sql` |
+| 02 | `Session1_Followup_26PMC132_SQL02_Insert_Departments.sql` |
+| 03 | `Session1_Followup_26PMC132_SQL03_Insert_Students.sql` |
+| 04 | `Session1_Followup_26PMC132_SQL04_Insert_Courses.sql` |
+| 05 | `Session1_Followup_26PMC132_SQL05_Update_Delete.sql` |
+| 06 | `Session1_Followup_26PMC132_SQL06_Alter_Table.sql` |
+| 07 | `Session1_Followup_26PMC132_SQL07_Data_Queries.sql` |
 
 ---
 
