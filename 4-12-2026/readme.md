@@ -186,6 +186,9 @@ SELECT * FROM appointment;
 The CityCare Hospital Database practical demonstrates how MySQL can be used to create and manage a relational database. By applying SQL constraints and testing invalid records, we understand how a database prevents duplicate, incomplete, and inconsistent information.
 
 **Technology Used:** MySQL  
+
 **Practical:** CityCare Hospital Database  
+
 **Prepared by:** JEFFIN SOJAN
+
 **Register Number:** 26PMC132
