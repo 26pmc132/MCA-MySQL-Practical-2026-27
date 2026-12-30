@@ -53,6 +53,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="802" height="332" alt="image" src="https://github.com/user-attachments/assets/dacfd4f0-daf3-4a24-a6ca-8398f2066966" />
 <!-- Keep your existing Day 01 screenshot here. -->
 
 ### Day 02 – UPDATE Commands
