@@ -70,6 +70,8 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="327" alt="2" src="https://github.com/user-attachments/assets/7b26f62d-7951-4cc1-865a-8b6d220baee2" />
+
 <!-- Keep your existing Day 02 screenshot here. -->
 
 ### Day 03 – DELETE Commands
@@ -87,6 +89,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="328" alt="3" src="https://github.com/user-attachments/assets/11db2ce0-9088-4203-9a4e-25a94b38da1d" />
 <!-- Keep your existing Day 03 screenshot here. -->
 
 ### Day 04 – INSERT Using Subqueries
@@ -103,6 +106,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="336" alt="4" src="https://github.com/user-attachments/assets/0b6242e5-90d2-45fb-a5e2-a21f1e19d069" />
 <!-- Keep your existing Day 04 screenshot here. -->
 
 ### Day 05 – COMMIT
@@ -119,6 +123,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="332" alt="5" src="https://github.com/user-attachments/assets/1b17514f-ce29-48a1-bfa3-0c53bb1fbe42" />
 <!-- Upload your Day 05 screenshot here using the GitHub README editor. -->
 
 ### Day 06 – ROLLBACK
@@ -136,6 +141,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="802" height="329" alt="6" src="https://github.com/user-attachments/assets/6257ba87-aa13-4ca2-9e62-db27bb396543" />
 <!-- Upload your Day 06 screenshot here using the GitHub README editor. -->
 
 ### Day 07 – Basic SELECT Statements
@@ -152,7 +158,8 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
-<!-- Upload your Day 07 screenshot here using the GitHub README editor. -->
+<<img width="797" height="335" alt="7" src="https://github.com/user-attachments/assets/835b8211-1c6f-423d-918f-4a7896e6a89c" />
+!-- Upload your Day 07 screenshot here using the GitHub README editor. -->
 
 ### Day 08 – Arithmetic Operations
 
@@ -169,6 +176,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="331" alt="8" src="https://github.com/user-attachments/assets/2de743bb-c959-407d-9567-bd0d55d39474" />
 <!-- Upload your Day 08 screenshot here using the GitHub README editor. -->
 
 ### Day 09 – DISTINCT Keyword
@@ -187,6 +195,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="805" height="330" alt="9" src="https://github.com/user-attachments/assets/c74fb063-08cd-4e17-8d86-5d2d5da9692d" />
 <!-- Upload your Day 09 screenshot here using the GitHub README editor. -->
 
 ### Day 10 – Comparison Operators
@@ -205,6 +214,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="803" height="331" alt="10" src="https://github.com/user-attachments/assets/837dfba2-a7d6-4145-b7c5-4f3cb70f8301" />
 <!-- Upload your Day 10 screenshot here using the GitHub README editor. -->
 
 ### Day 11 – BETWEEN Operator
@@ -221,6 +231,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="804" height="338" alt="11" src="https://github.com/user-attachments/assets/d317a5a3-fe1d-4db8-bbd4-dc309bb065de" />
 <!-- Upload your Day 11 screenshot here using the GitHub README editor. -->
 
 ### Day 12 – IN Operator
@@ -238,6 +249,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="808" height="335" alt="12" src="https://github.com/user-attachments/assets/3ca48976-413f-4d56-9816-3a94dbc7ef40" />
 <!-- Upload your Day 12 screenshot here using the GitHub README editor. -->
 
 ### Day 13 – ALL Operator and Subqueries
@@ -253,6 +265,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="805" height="334" alt="13" src="https://github.com/user-attachments/assets/b0beed46-f1b1-474d-81ee-c024181e26bb" />
 <!-- Upload your Day 13 screenshot here using the GitHub README editor. -->
 
 ### Day 14 – LIKE Operator
@@ -270,6 +283,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="803" height="334" alt="14" src="https://github.com/user-attachments/assets/c46a97de-4d51-43be-b765-73a15cc39d6f" />
 <!-- Upload your Day 14 screenshot here using the GitHub README editor. -->
 
 ### Day 15 – NULL Value Handling
@@ -287,6 +301,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="806" height="333" alt="15" src="https://github.com/user-attachments/assets/487a0e32-f75b-4f18-9ede-deaef57663b1" />
 <!-- Upload your Day 15 screenshot here using the GitHub README editor. -->
 
 ### Day 16 – AND Operator
@@ -303,6 +318,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="807" height="332" alt="16" src="https://github.com/user-attachments/assets/2877c989-eb23-4694-ba7f-f20f27d6be39" />
 <!-- Upload your Day 16 screenshot here using the GitHub README editor. -->
 
 ### Day 17 – OR Operator
@@ -319,6 +335,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="808" height="426" alt="17" src="https://github.com/user-attachments/assets/c30419b8-1ab6-4024-95bb-60f25aebd1b0" />
 <!-- Upload your Day 17 screenshot here using the GitHub README editor. -->
 
 ### Day 18 – NOT Operator
@@ -336,6 +353,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="805" height="334" alt="18" src="https://github.com/user-attachments/assets/b5a00594-0e7d-4d7f-90a7-d0592a3b4b7f" />
 <!-- Upload your Day 18 screenshot here using the GitHub README editor. -->
 
 ### Day 19 – Combined Conditions
@@ -353,6 +371,7 @@ All practical exercises are performed using the `college_db` database.
 
 **Screenshot:**
 
+<img width="809" height="426" alt="19" src="https://github.com/user-attachments/assets/e12bcfbe-a7e1-422b-a4c1-45a86706b1d6" />
 <!-- Upload your Day 19 screenshot here using the GitHub README editor. -->
 
 ### Day 20 – SQL Placement Challenge
